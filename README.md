@@ -5,12 +5,10 @@ The board designs are made using [KiCad](https://www.kicad.org/), wich you can d
 
 In order to assist with routing, we used the [freerouting](https://www.freerouting.app/) plugin, which you can install if you wish from the KiCad plugin manager.
 
-## Building the board
-
-### Required components
+## Required components
 Prices are estimates and may have changed. Many parts only come in multi-packs. "Qty used on boards" is how many get soldered on, and "Order" is how many listings to buy.
 
-#### Board components
+### Board components
 | Component | Qty used on boards | Order | Used on | Est. price | Link |
 |---|---|---|---|---|---|
 | HiLetgo ESP32-DevKitC (ESP32-WROOM-32U), 2 pack | 1 | 1 pack | Data board (the other one will be the receiver) | $15.19 | [Amazon](https://www.amazon.com/HiLetgo-ESP32-DevKitC-ESP32-WROOM-32U-ESP-WROOM-32U-Development/dp/B09KLS2YB3) |
@@ -30,7 +28,7 @@ Prices are estimates and may have changed. Many parts only come in multi-packs. 
 
 **\*Note:** The Adafruit 10-DOF IMU is out of production. Next year's design will switch to a different IMU.
 
-#### Additional Components
+### Additional Components
 | Component | Order | Est. price | Link |
 |---|---|---|---|
 | High gain WiFi antennas, 2 pack | 1 pack | $9.99 | [Amazon](https://www.amazon.com/Wireless-Bluetooth-Security-Surveillance-PC%EF%BC%8811-4in%EF%BC%89/dp/B07YRSPRK6) |
@@ -43,12 +41,12 @@ Prices are estimates and may have changed. Many parts only come in multi-packs. 
 | 4GB microSD card | 1 | $8.67 | [Amazon](https://www.amazon.com/Lerdisk-Wholesale-4GB-Produced-Authorized/dp/B0D3D33YV7) |
 | | | **~$63.36** | |
 
-### Ordering the PCB
+## Ordering the PCB
 We had [JLCPCB](https://jlcpcb.com/) fabricate our boards, which for this design costs around $10.
 
 Head over to their website for instuctrions on how to export the design from KiCad.
 
 ## When you've built the board
-Head back to [Radio-Telemetry](https://github.com/HHS-EVGP/Radio-Telemetry) for instructions on running the whole data system. If you have any other questions, feel free to ask us!
+Head back to [Radio-Telemetry](https://github.com/HHS-EVGP/Radio-Telemetry) for instructions on running the whole data system. If you have any questions, feel free to ask us!
 
 **Looking for a way to mount the boards to your car?** Check out our public mounting designs [here](https://cad.onshape.com/documents/24c5353d445b6bde530ad9ff).
