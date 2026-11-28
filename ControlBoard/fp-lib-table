@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "EVGP_Footprints")(type "KiCad")(uri "${KIPRJMOD}/../footprints/EVGP_Footprints.pretty")(options "")(descr "EVGP 2026 footprints (in repo)"))
+)

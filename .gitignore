@@ -1,0 +1,21 @@
+# KiCad caches & per-user state
+fp-info-cache
+*.kicad_prl
+~*.lck
+*.lck
+
+# Backups / autosave
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+\#auto_saved_files\#
+
+# Autorouter (Freerouting / Specctra)
+*.dsn
+*.ses
+*.rules
+
+# Reports
+*.rpt
